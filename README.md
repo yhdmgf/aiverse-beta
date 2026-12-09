@@ -43,7 +43,7 @@
 - **正式版下载**：[https://aivapp.cn/download](https://aivapp.cn/download)
 - **官方主仓库**：[yhdmgf/AiVerse](https://github.com/yhdmgf/AiVerse)
 - **问题反馈**：测试中遇到的问题欢迎到[主仓库 Issues](https://github.com/yhdmgf/AiVerse/issues) 提交，附上版本号、复现步骤、设备型号与系统版本。
-
+ 
 ## 免责声明
 
 测试版按「现状」提供，仅供学习、研究与合法的软件开发用途。使用测试版产生的任何风险与损失由使用者自行承担。若不同意上述声明，请立即停止使用并卸载本软件。
