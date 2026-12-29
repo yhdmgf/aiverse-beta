@@ -31,12 +31,6 @@ Each Release directly ships three APKs (fixed file names, no version number) plu
 
 Please confirm your device architecture before installing; if you are not sure, it is recommended to install the universal build.
 
-## Want the latest build but it's not there yet?
-
-When a commit has just been pushed but the corresponding beta build hasn't been produced yet, you have two options:
-
-1. **One-click trigger via web page**: open the [beta trigger page](https://aivapp.cn/trigger/) and click "Trigger Build" to queue a build on GitHub on your behalf (global rate limit: shared by everyone, at most one successful trigger per hour).
-2. **Wait for the next scheduled run**: builds run automatically at 00:00 / 06:00 / 12:00 / 18:00 Beijing time.
 
 ## Stable version and feedback
 
